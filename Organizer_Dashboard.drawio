@@ -1,9 +1,48 @@
 <mxfile host="app.diagrams.net">
-  <diagram name="Page-1" id="d9XYV16w2eU6aAE2xlFv">
-    <mxGraphModel>
+  <diagram name="Organizer Dashboard" id="d9XYV16w2eU6aAE2xlFv">
+    <mxGraphModel dx="1406" dy="780" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="oSvHxtje0TAgJMYSaBg2-1" parent="1" style="rounded=1;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="700" width="1100" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="oSvHxtje0TAgJMYSaBg2-2" parent="1" style="fontStyle=1;fontSize=18;align=center;verticalAlign=middle;strokeWidth=2;" value="Student Activities Management System (SAMS) - Organizer Dashboard" vertex="1">
+          <mxGeometry height="60" width="1100" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="oSvHxtje0TAgJMYSaBg2-3" parent="1" style="text;fontSize=16;fontStyle=1;" value="Welcome, Organizer" vertex="1">
+          <mxGeometry height="30" width="220" x="50" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="oSvHxtje0TAgJMYSaBg2-4" parent="1" style="rounded=1;strokeWidth=2;align=center;" value="Total Activities&#xa;&#xa;12" vertex="1">
+          <mxGeometry height="90" width="220" x="50" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="oSvHxtje0TAgJMYSaBg2-5" parent="1" style="rounded=1;strokeWidth=2;align=center;" value="Active Events&#xa;&#xa;5" vertex="1">
+          <mxGeometry height="90" width="220" x="320" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="oSvHxtje0TAgJMYSaBg2-6" parent="1" style="rounded=1;strokeWidth=2;align=center;" value="Pending Requests&#xa;&#xa;18" vertex="1">
+          <mxGeometry height="90" width="220" x="590" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="oSvHxtje0TAgJMYSaBg2-7" parent="1" style="rounded=1;strokeWidth=2;align=center;" value="Registered Students&#xa;&#xa;240" vertex="1">
+          <mxGeometry height="90" width="220" x="860" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="oSvHxtje0TAgJMYSaBg2-8" parent="1" style="rounded=1;strokeWidth=2;fontStyle=1;" value="Manage Activities" vertex="1">
+          <mxGeometry height="260" width="1030" x="50" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="oSvHxtje0TAgJMYSaBg2-9" parent="1" style="text;fontSize=13;spacingTop=15;" value="Activity Name        Date        Status        Participants        Actions&#xa;&#xa;Robotics Workshop    10-Oct      Active           45         [Edit] [View]&#xa;Coding Contest       18-Oct      Active           82         [Edit] [View]&#xa;Sports Day           25-Oct      Draft            60         [Edit] [Publish]&#xa;Volunteer Campaign   30-Oct      Active           53         [Edit] [View]" vertex="1">
+          <mxGeometry height="190" width="980" x="70" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="oSvHxtje0TAgJMYSaBg2-10" parent="1" style="rounded=1;strokeWidth=2;fontStyle=1;" value="Create Activity" vertex="1">
+          <mxGeometry height="50" width="180" x="50" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="oSvHxtje0TAgJMYSaBg2-11" parent="1" style="rounded=1;strokeWidth=2;fontStyle=1;" value="Generate Report" vertex="1">
+          <mxGeometry height="50" width="180" x="260" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="oSvHxtje0TAgJMYSaBg2-12" parent="1" style="rounded=1;strokeWidth=2;fontStyle=1;" value="View Notifications" vertex="1">
+          <mxGeometry height="50" width="200" x="470" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="oSvHxtje0TAgJMYSaBg2-13" parent="1" style="rounded=1;strokeWidth=2;fontStyle=1;" value="Logout" vertex="1">
+          <mxGeometry height="50" width="150" x="930" y="570" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
