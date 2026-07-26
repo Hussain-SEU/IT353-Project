@@ -1,9 +1,33 @@
 <mxfile host="app.diagrams.net">
-  <diagram name="Page-1" id="kq0l53nODIOTEiYzRWhr">
-    <mxGraphModel>
+  <diagram name="Dashboard" id="kq0l53nODIOTEiYzRWhr">
+    <mxGraphModel dx="1406" dy="780" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="A1K0AK7GzlwTgnWKL17G-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="500" width="700" x="50" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="A1K0AK7GzlwTgnWKL17G-2" parent="1" style="rounded=0;fillColor=#d5e8d4;fontStyle=1;fontSize=18;" value="SAMS Dashboard" vertex="1">
+          <mxGeometry height="50" width="700" x="50" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="A1K0AK7GzlwTgnWKL17G-3" parent="1" style="text;html=1;fontSize=16;fontStyle=1;" value="Welcome, Student" vertex="1">
+          <mxGeometry height="30" width="200" x="70" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="A1K0AK7GzlwTgnWKL17G-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="My Activities&#xa;&#xa;• Robotics Club&#xa;• Sports Club&#xa;• Volunteer Program" vertex="1">
+          <mxGeometry height="180" width="280" x="70" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="A1K0AK7GzlwTgnWKL17G-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Upcoming Events&#xa;&#xa;• Orientation Week&#xa;• Coding Competition&#xa;• Charity Campaign" vertex="1">
+          <mxGeometry height="180" width="280" x="410" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="A1K0AK7GzlwTgnWKL17G-6" parent="1" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" value="Register Activity" vertex="1">
+          <mxGeometry height="50" width="180" x="130" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="A1K0AK7GzlwTgnWKL17G-7" parent="1" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" value="View My Registrations" vertex="1">
+          <mxGeometry height="50" width="220" x="350" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="A1K0AK7GzlwTgnWKL17G-8" parent="1" style="rounded=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;" value="Logout" vertex="1">
+          <mxGeometry height="50" width="90" x="600" y="530" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
