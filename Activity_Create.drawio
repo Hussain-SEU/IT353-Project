@@ -1,0 +1,73 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Create Activity" id="TXAZ8W8BErVyNbKZdj2u">
+    <mxGraphModel dx="1406" dy="780" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="-D2-0lUqQBjL-45KN90f-1" parent="1" style="rounded=1;strokeWidth=2;fillColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="690" width="980" x="40" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="-D2-0lUqQBjL-45KN90f-2" parent="1" style="fontSize=18;fontStyle=1;align=center;verticalAlign=middle;strokeWidth=2;" value="Student Activities Management System (SAMS)" vertex="1">
+          <mxGeometry height="60" width="980" x="40" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="-D2-0lUqQBjL-45KN90f-3" parent="1" style="text;fontSize=20;fontStyle=1;" value="Create New Activity" vertex="1">
+          <mxGeometry height="30" width="260" x="390" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="-D2-0lUqQBjL-45KN90f-4" parent="1" style="text;fontSize=14;" value="Activity Name" vertex="1">
+          <mxGeometry height="25" width="140" x="100" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="-D2-0lUqQBjL-45KN90f-5" parent="1" style="rounded=1;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="35" width="550" x="280" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="-D2-0lUqQBjL-45KN90f-6" parent="1" style="text;fontSize=14;" value="Activity Date" vertex="1">
+          <mxGeometry height="25" width="140" x="100" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="-D2-0lUqQBjL-45KN90f-7" parent="1" style="rounded=1;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="35" width="220" x="280" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="-D2-0lUqQBjL-45KN90f-8" parent="1" style="text;fontSize=14;" value="Start Time" vertex="1">
+          <mxGeometry height="25" width="140" x="100" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="-D2-0lUqQBjL-45KN90f-9" parent="1" style="rounded=1;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="35" width="150" x="280" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="-D2-0lUqQBjL-45KN90f-10" parent="1" style="text;fontSize=14;" value="End Time" vertex="1">
+          <mxGeometry height="25" width="100" x="520" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="-D2-0lUqQBjL-45KN90f-11" parent="1" style="rounded=1;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="35" width="150" x="640" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="-D2-0lUqQBjL-45KN90f-12" parent="1" style="text;fontSize=14;" value="Maximum Participants" vertex="1">
+          <mxGeometry height="25" width="170" x="100" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="-D2-0lUqQBjL-45KN90f-13" parent="1" style="rounded=1;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="35" width="220" x="280" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="-D2-0lUqQBjL-45KN90f-14" parent="1" style="text;fontSize=14;" value="Registration Due Date" vertex="1">
+          <mxGeometry height="25" width="170" x="100" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="-D2-0lUqQBjL-45KN90f-15" parent="1" style="rounded=1;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="35" width="220" x="280" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="-D2-0lUqQBjL-45KN90f-16" parent="1" style="text;fontSize=14;" value="Activity Status" vertex="1">
+          <mxGeometry height="25" width="150" x="100" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="-D2-0lUqQBjL-45KN90f-17" parent="1" style="rounded=1;strokeWidth=2;align=left;spacingLeft=10;" value="Published ▼" vertex="1">
+          <mxGeometry height="35" width="220" x="280" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="-D2-0lUqQBjL-45KN90f-18" parent="1" style="text;fontSize=14;" value="Activity Notes (Optional)" vertex="1">
+          <mxGeometry height="25" width="180" x="100" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="-D2-0lUqQBjL-45KN90f-19" parent="1" style="rounded=1;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="90" width="550" x="280" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="-D2-0lUqQBjL-45KN90f-20" parent="1" style="rounded=1;strokeWidth=2;fontStyle=1;" value="Save Activity" vertex="1">
+          <mxGeometry height="45" width="160" x="380" y="635" as="geometry" />
+        </mxCell>
+        <mxCell id="-D2-0lUqQBjL-45KN90f-21" parent="1" style="rounded=1;strokeWidth=2;fontStyle=1;" value="Cancel" vertex="1">
+          <mxGeometry height="45" width="130" x="570" y="635" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
